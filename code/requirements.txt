@@ -1,0 +1,6 @@
+numpy
+pandas
+matplotlib
+krpc
+trimesh
+pyglet<2
